@@ -1,0 +1,11 @@
+{
+  "name": "claude-winter-themes",
+  "owner": { "name": "claude-winter-themes" },
+  "plugins": [
+    { "name": "winter-den", "source": "./plugins/winter-den", "description": "A cosy dot-matrix room: fireplace, tree, sleeping cat, snow past the window" },
+    { "name": "session-band", "source": "./plugins/session-band", "description": "Your 5-hour and 7-day limits and your other sessions above the prompt" },
+    { "name": "neon-frost", "source": "./plugins/neon-frost", "description": "A synthwave winter night: striped ice sun, neon peaks, ice grid" },
+    { "name": "new-year-night", "source": "./plugins/new-year-night", "description": "A snowy New Year night with a cottage, trees, Santas and a sleigh" },
+    { "name": "honu-lagoon", "source": "./plugins/honu-lagoon", "description": "A light aqua lagoon with pixel sea turtles" }
+  ]
+}
